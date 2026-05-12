@@ -1,0 +1,102 @@
+body{
+margin:0;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:#0f172a;
+font-family:Arial, Helvetica, sans-serif;
+color:white;
+}
+
+/* CARD PRINCIPAL */
+
+.container{
+width:380px;
+padding:40px;
+background:#111827;
+border-radius:12px;
+border:1px solid #1f2937;
+box-shadow:0 0 30px rgba(0,0,0,0.6);
+}
+
+/* TÍTULO */
+
+h1{
+text-align:center;
+margin-bottom:30px;
+font-size:32px;
+color:#38bdf8;
+}
+
+/* INPUT */
+
+input{
+width:100%;
+padding:14px;
+border-radius:8px;
+border:1px solid #374151;
+background:#020617;
+color:white;
+font-size:16px;
+margin-top:5px;
+margin-bottom:20px;
+}
+
+/* BOTÃO */
+
+button{
+width:100%;
+padding:14px;
+border:none;
+border-radius:8px;
+background:#38bdf8;
+color:#020617;
+font-weight:bold;
+font-size:16px;
+cursor:pointer;
+transition:0.25s;
+}
+
+button:hover{
+background:#0ea5e9;
+transform:translateY(-2px);
+}
+
+/* RESULTADO */
+
+#tempo{
+margin-top:25px;
+padding:20px;
+background:#020617;
+border-radius:10px;
+border:1px solid #1f2937;
+text-align:center;
+}
+
+#tempo h2{
+margin-bottom:10px;
+font-size:22px;
+}
+
+.temp{
+font-size:48px;
+font-weight:bold;
+color:#22c55e;
+}
+
+.clima{
+margin-top:8px;
+font-size:16px;
+color:#cbd5f5;
+text-transform:capitalize;
+}
+
+label{
+font-size:14px;
+color:#9ca3af;
+}
+#map{
+    height: 300px;
+    width: 400px;
+}
